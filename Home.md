@@ -1,4 +1,4 @@
-MultiMarkdown User's Guide
+# MultiMarkdown User's Guide #
 
 This User's Guide is published as a
 [wiki](https://github.com/fletcher/MultiMarkdown/wiki) so that it can be
