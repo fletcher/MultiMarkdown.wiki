@@ -5,9 +5,9 @@ This User's Guide is published as a
 edited by everyone. Please feel free to edit the document for any improvements
 you feel are needed. I can always revert changes if I think it's necessary.
 
-This wiki can be cloned by git as well, from:
+This wiki can be cloned by git as well, using:
 
-<https://fletcher@github.com/fletcher/MultiMarkdown.wiki.git>
+	git clone https://fletcher@github.com/fletcher/MultiMarkdown.wiki.git
 
 
 **Note:** This guide is written in MultiMarkdown, whereas the github wiki
