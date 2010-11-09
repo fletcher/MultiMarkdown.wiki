@@ -1,5 +1,6 @@
 MultiMarkdown User's Guide
 
+**Note:** This guide is written in MultiMarkdown, whereas the github wiki supports regular Markdown.  Some features (tables, math, etc) won't work, but overall it should be intelligible.  I will reorganize the way the manual is built so that this repository can be used to create a properly formatted pdf version of the manual
 
 [[Introduction]]
 
@@ -7,27 +8,22 @@ MultiMarkdown User's Guide
 
 [[Quickstart Guide to MultiMarkdown]]
 
-introduction.txt
-	what_is_multimarkdown.txt
+[[MultiMarkdown Syntax Guide]]
 
-quickstart_guide_to_multimarkd.txt
+[[MultiMarkdown and LaTeX]]
 
-multimarkdown_syntax_guide.txt
+[[Advanced Features and Customization]]
 
-multimarkdown_and_latex.txt
+[[Component Software]]
 
-advanced_features_and_customiz.txt
+[[Applications that Support MultiMarkdown]]
 
-component_software.txt
+[[Technical Issues]]
 
-applications_that_support_mult.txt
+[[Acknowledgments]]
 
-technical_issues.txt
+[[Known Issues]]
 
-acknowledgments.txt
+[[Things to Do]]
 
-known_issues.txt
-
-things_to_do.txt
-
-version_history.txt
+[[Version History]]
