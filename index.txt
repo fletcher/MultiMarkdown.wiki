@@ -1,28 +1,33 @@
 # Overall structure for MMD User's Guide #
 
+# to create a merged copy, run:
+
+# mmd_merge.pl index.txt > manual.txt 
+
+
 metadata.txt
 
-introduction.txt
-	what_is_multimarkdown.txt
+Introduction.md
+	What-Is-MultiMarkdown.md
 
-quickstart_guide_to_multimarkd.txt
+Quickstart-Guide-to-Multimarkdown.md
 
-multimarkdown_syntax_guide.txt
+Multimarkdown-Syntax-Guide.md
 
-multimarkdown_and_latex.txt
+Multimarkdown-and-LaTeX.md
 
-advanced_features_and_customiz.txt
+Advanced-Features-and-Customization.md
 
-component_software.txt
+Component-Software.md
 
-applications_that_support_mult.txt
+Applications-that-Support-MultiMarkdown.md
 
-technical_issues.txt
+Technical-Issues.md
 
-acknowledgments.txt
+Acknowledgments.md
 
-known_issues.txt
+Known-Issues.md
 
-things_to_do.txt
+Things-to-Do.md
 
-version_history.txt
+Version-History.md
