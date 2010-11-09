@@ -17,28 +17,28 @@ built so that this repository can be used to create a properly formatted pdf
 version of the manual
 
 
-[[Introduction]]
+* [[Introduction]]
 
-[[What Is Multimarkdown]]
+	* [[What Is Multimarkdown]]
 
-[[Quickstart Guide to MultiMarkdown]]
+* [[Quickstart Guide to MultiMarkdown]]
 
-[[MultiMarkdown Syntax Guide]]
+* [[MultiMarkdown Syntax Guide]]
 
-[[MultiMarkdown and LaTeX]]
+* [[MultiMarkdown and LaTeX]]
 
-[[Advanced Features and Customization]]
+* [[Advanced Features and Customization]]
 
-[[Component Software]]
+* [[Component Software]]
 
-[[Applications that Support MultiMarkdown]]
+* [[Applications that Support MultiMarkdown]]
 
-[[Technical Issues]]
+* [[Technical Issues]]
 
-[[Acknowledgments]]
+* [[Acknowledgments]]
 
-[[Known Issues]]
+* [[Known Issues]]
 
-[[Things to Do]]
+* [[Things to Do]]
 
-[[Version History]]
+* [[Version History]]
