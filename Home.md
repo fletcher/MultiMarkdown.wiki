@@ -5,6 +5,10 @@ This User's Guide is published as a
 edited by everyone. Please feel free to edit the document for any improvements
 you feel are needed. I can always revert changes if I think it's necessary.
 
+You can download as a pdf:
+
+ * <https://github.com/fletcher/MultiMarkdown/wiki/manual.pdf>
+
 This wiki can be cloned by git as well, using:
 
 	git clone https://fletcher@github.com/fletcher/MultiMarkdown.wiki.git
