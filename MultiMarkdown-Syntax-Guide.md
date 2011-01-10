@@ -1,5 +1,4 @@
 
-
 # MultiMarkdown Syntax Guide #
 
 This is a guide to the markup syntax used in the MultiMarkdown system.
@@ -533,7 +532,9 @@ to use one. If you prefer to omit the locator, just use an empty
 set of square brackets before the citation:
 
 	This is a statement that should be attributed to its 
-	source[][#Doe:2006].
+	source[#Doe:2006][].
+
+Notice the inconsistency between references with and without locator. The empty square brackets have to be placed AFTER the reference, not before.
 
 There are no rules on the citation key format that you use (e.g. `Doe:2006`),
 but it must be preceded by a `#`, just like footnotes use `^`.
@@ -600,6 +601,10 @@ serially:
 giving the output:
 
 	(1, p. 3) (2, p. 10)
+
+Notice that empty square brackets have to be placed AFTER the reference if you don't want to use a locator:
+
+	[#Doe:1996][][#Smith:2005][]
 
 I recognize that this is not really a standardized format, but again I remind
 you that the bibliography support in MultiMarkdown is minimal. If you want
