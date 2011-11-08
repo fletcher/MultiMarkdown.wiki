@@ -100,9 +100,6 @@ information).
 You must have `bibtex` installed and working, and the `.bib` file must be in
 your working directory.
 
-### Chapterstyle ###
-
-This is used to designate the `chapterstyle` in LaTeX memoir documents.
  
 ### Copyright ###
 
@@ -161,6 +158,12 @@ The languages are written using the English word (e.g. "german" not
 Used to designate an XSLT file to convert an XHTML document to a LaTeX
 document. The LaTeX document can then be converted to PDF by `pdflatex`. This
 key used to be called `XSLT File`.
+
+
+### My Chapter Style ###
+
+This is used to designate the `mychapterstyle` in LaTeX memoir documents.
+
 
 ### Pagestyle ###
 
