@@ -165,7 +165,7 @@ key used to be called `XSLT File`.
 This is used to designate the `mychapterstyle` in LaTeX memoir documents.
 
 
-### Pagestyle ###
+### My Page Style ###
 
 This is used to designate the `pagestyle` in LaTeX memoir documents.
 
