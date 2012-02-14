@@ -437,6 +437,7 @@ The requirements are:
 * There must be at least one `|` per line
 * The second line must contain only `|`,`-`,`:`,`.`, or spaces
 * Cell content must be on one line only
+* No blank lines
 * Columns are separated by `|`
 * The first line of the table, and the alignment/divider line, must start at 
 	the beginning of the line
