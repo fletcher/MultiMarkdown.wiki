@@ -1,9 +1,8 @@
-
 # MultiMarkdown and LaTeX #
 
 [LaTeX](http://www.latex-project.org/) is a professional quality typesetting
 system that can be used to take plain text markup and produce a high quality
-pdf, complete with table of contents, index, glosssary, etc. It's a fairly
+pdf, complete with table of contents, index, glossary, etc. It's a fairly
 complicated program, but capable of doing most of the work for you. One of my
 goals with MultiMarkdown was to make it even easier to create a LaTeX
 document, with minimal knowledge of the LaTeX syntax. In fact, you can create
