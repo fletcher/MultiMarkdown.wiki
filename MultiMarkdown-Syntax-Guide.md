@@ -658,97 +658,62 @@ handles it for you. The text after the semi-colon is the usual locator text
 If you don't include a semi-colon, then the `\citep` command is used in the
 usual fashion.
 
-## Math Syntax ##
+## Math Support ##
 
-### Introduction to Math support ###
+MultiMarkdown 2.0 supported [ASCIIMathML] embedded with MultiMarkdown
+documents. This syntax was then converted to MathML for XHTML output, and then
+further processed into LaTeX when creating LaTeX output. The benefit of this
+was that the ASCIIMathML syntax was pretty straightforward. The downside was
+that only a handful of browsers actually support MathML, so most of the time
+it was only useful for LaTeX. Many MMD users who are interested in LaTeX
+output already knew LaTeX, so they sometimes preferred native math syntax,
+which led to several hacks.
 
+MultiMarkdown 3.0 does not have built in support for ASCIIMathML. In fact, I
+would probably have to write a parser from scratch to do anything useful with
+it, which I have little desire to do. So I came up with a compromise.
 
-**Note**: *Math support within MultiMarkdown is created using MathML. MathML
-is not fully supported in many browsers, so your mileage may vary (I honestly
-don't care whether Internet Explorer works --- get a real browser. Support
-within Firefox is pretty good, but not perfect.) This feature is quite useful,
-however, when generating a PDF via LaTeX.*
+ASCIIMathML is no longer supported by MultiMarkdown. Instead, you *can* use
+LaTeX to code for math within your document. When creating a LaTeX document,
+the source is simply passed through, and LaTeX handles it as usual. *If* you
+desire, you can add a line to your header when creating XHTML documents that
+will allow [MathJax] to appropriately display your math.
 
-*To view a file with MathML properly in Firefox, it must have the file ending
-".xhtml". I don't know why, and it seems dumb that file extensions are so
-important in 2007. But for now, that's the way it is.*
+Normally, MathJax *and* LaTeX supported using `\[ math \]` or `\( math \)` to
+indicate that math was included. MMD stumbled on this due to some issues with
+escaping, so instead we use `\\[ math \\]` and `\\( math \\)`. See an
+example:
 
-MultiMarkdown supports [ASCIIMathML](http://en.wikipedia.org/wiki/ASCIIMathML)
-a syntax for converting mathematical equations from plain text into
-[MathML](http://en.wikipedia.org/wiki/MathML). MathML can be used within
-properly formatted XHTML documents to display well typeset mathematical
-formula.
-
-The conversion used to managed by
-[ASCIIMathPHP](http://www.jcphysics.com/ASCIIMath/), which was a PHP script
-that had to be run separately from MultiMarkdown itself. As of version
-2.0b.b4, however, I am using the
-[Text::ASCIIMathML](http://search.cpan.org/~nodine/Text-ASCIIMathML/) Perl
-module for support built into the MultiMarkdown script.
-
-### MultiMarkdown Math Syntax ###
-
-Basically, use use `<<` and `>>` as delimiters to indicate that you are
-including math in your document. You can use this to create an inline formula,
-or you can create independent equations, each in it's own paragraph. These can
-also then be converted properly into LaTeX math environments.
-
-Additionally, you can include a `[label]` tag at the end of the equation to
-allow you to reference it elsewhere in your text with the label. For example:
-
-	<< e^(i pi) + 1 = 0 [Euler's identity]>>
+	latex input:	mmd-article-header  
+	Title:			MultiMarkdown Math Example  
+	latex input:	mmd-article-begin-doc  
+	latex footer:	mmd-memoir-footer  
+	xhtml header:	<script type="text/javascript"
+		src="http://localhost/~fletcher/math/mathjax/MathJax.js">
+		</script>
+				
+				
+	An example of math within a paragraph --- \\({e}^{i\pi }+1=0\\)
+	--- easy enough.
 	
-	<< x_(1,2) = (-b+-sqrt(b^2-4ac))/(2a) [quadratic equation solution]>>
+	And an equation on it's own:
 	
-	You can also include formulas within a sentence, such as
-	<<x^2 + y^2 = 1>>.  You can then make a reference to
-	[Euler's identity].
+	\\[ {x}_{1,2}=\frac{-b\pm \sqrt{{b}^{2}-4ac}}{2a} \\]
+	
+	That's it.
 
-is converted into:
+You would, of course, need to change the `xhtml header` metadata to point to
+your own installation of MathJax.
 
-> << e^(i pi) + 1 = 0 [Euler's identity]>>
+**Note**: MultiMarkdown doesn't actually *do* anything with the code inside
+the brackets. It simply strips away the extra backslash and passes the LaTeX
+source unchanged, where it is handled by MathJax *if* it's properly installed,
+or by LaTeX. If you're having trouble, you can certainly email the
+[MultiMarkdown Discussion List], but I do not provide support for LaTeX code.
 
-> << x_(1,2) = (-b+-sqrt(b^2-4ac))/(2a) [quadratic equation solution]>>
-
-> You can also include formulas within a sentence, such as
-> << x^2 + y^2 = 1>>. You can then make a reference to [Euler's identity].
-
-### Superscripts ###
-
-By using the math mode above, you can include superscripts and the like in
-MultiMarkdown documents that don't necessarily have to be separate formulas.
-For example:
-
-	<<2^pi>>
-
-becomes 
-
-> <<2^pi>>.
-
-This is, of course, subject to the same limitations as MathML in general.
-
-### MathML Difficulties ###
-
-There are some glitches in this process. First, many browsers don't fully
-support MathML, and sometimes you have to go through great lengths to get the
-browser to recognize it properly. Firefox, for instance, requires an `.xhtml`
-extension to properly recognize the file as `XHTML` instead of `HTML`. This
-may not be an ideal solution for everybody, but it **does** allow you to use a
-plain english syntax to represent mathematical formulas and symbols within
-Markdown documents, which was my goal. Others may prefer to use custom
-solutions using raw LaTeX source, but I didn't want to have to learn the LaTeX
-math syntax.
-
-On the up side, however, this does give wonderful output when combined with my
-XSLT scripts to generate LaTeX documents and PDF's. I am open to input on this
-feature, and suspect it will become increasingly useful as browser support for
-MathML improves.
-
-For more information on supporting MathML in web browsers, I have written a
-brief introduction to 
-[Supporting MathML](http://fletcherpenney.net/2008/08/supporting_mathml) on my web
-site.
-
+[ASCIIMathML]:	http://www.chapman.edu/~jipsen/mathml/Asciimath.html
+[MathJax]: 		http://www.mathjax.org/
+[MultiMarkdown Discussion List]: http://groups.google.com/group/multimarkdown/
 
 ## Definition Lists ##
 
