@@ -682,7 +682,7 @@ will allow [MathJax] to appropriately display your math.
 Normally, MathJax *and* LaTeX supported using `\[ math \]` or `\( math \)` to
 indicate that math was included. MMD stumbled on this due to some issues with
 escaping, so instead we use `\\[ math \\]` and `\\( math \\)`. See an
-example:
+example (Github also renders MathJax in code blocks, so you have to look into the source by editing this page):
 
 	latex input:	mmd-article-header  
 	Title:			MultiMarkdown Math Example  
