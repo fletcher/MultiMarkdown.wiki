@@ -348,7 +348,7 @@ This will generate width and height attributes for the image, and a border
 around the link. And while it can be argued that it does look "like it's been
 marked up with tags [and] formatting instructions", even I can't argue too
 strongly against it. The link and the title in quotes already look like some
-form of markup, and the the additional tags are hardly that intrusive, and
+form of markup, and the additional tags are hardly that intrusive, and
 they offer a great deal of functionality. They might even be useful in further
 functions (citations?).
 
