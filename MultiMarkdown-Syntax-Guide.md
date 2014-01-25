@@ -416,7 +416,7 @@ Basically, it allows you to turn:
 	Content       |   **Cell**    |         Cell |
 	
     New section   |     More      |         Data |
-    And more      |            And more          |
+    And more      |            And more          ||
     [Prototype table]
 
 into a [table][Prototype Table].
