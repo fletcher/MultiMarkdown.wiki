@@ -747,11 +747,6 @@ term and the first definition.
 Definitions may contain other block level elements, such as lists,
 blockquotes, or other definition lists.
 
-Unlike PHP Markdown Extra, all definitions are wrapped in `<p>` tags. First, I
-was unable to get Markdown *not* to create paragraphs. Second, I didn't see
-where it mattered - the only difference seems to be aesthetic, and I actually
-prefer the `<p>` tags in place. Let me know if this is a problem.
-
 See the [PHP Markdown Extra][] page for more information.
 
 ## Appendices ##
