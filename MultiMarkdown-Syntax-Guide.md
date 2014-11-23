@@ -300,7 +300,7 @@ To handle this, my XSLT files will make use of `<img>` dimensions (e.g.
 `height` and `width`). If present, the image will be scaled. If only one
 dimension is specified, the image will be scaled proportionately. If neither
 `height` nor `width` is specified, then the image will be scaled such that
-it's width is the same as a column of text. This is to prevent high resolution
+its width is the same as a column of text. This is to prevent high resolution
 images from overflowing the page. Unfortunately, it has the side effect of
 "zooming" in on smaller images. So, if you have images that are being scaled
 in a way that you do not desire, simply specify at least one dimension.
@@ -696,7 +696,7 @@ example (Github also renders MathJax in code blocks, so you have to look into th
 	An example of math within a paragraph --- \\({e}^{i\pi }+1=0\\)
 	--- easy enough.
 	
-	And an equation on it's own:
+	And an equation on its own:
 	
 	\\[ {x}_{1,2}=\frac{-b\pm \sqrt{{b}^{2}-4ac}}{2a} \\]
 	
