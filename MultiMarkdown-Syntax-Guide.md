@@ -395,9 +395,12 @@ find.
 
 This is what the final result looks like:
 
-> Here is some text containing a footnote.[^somesamplefootnote]
+<div>
+Here is some text containing a footnote.<sup>1</sup>
+<hr>
+1. Here is the text of the footnote itself.  ↩
+</div>
 
-[^somesamplefootnote]: Here is the text of the footnote itself.
 
 ## Tables ##
 
