@@ -74,7 +74,7 @@ if using the memoir class, you might want a first level header to be
 interpreted as a chapter, rather than as a part. To do this, simply set `Base
 Header Level` to `2`.
 
-### Base URL (Deprecated)###
+### Base URL (Deprecated) ###
 
 Deprecated - WikiWords and WikiLinks no longer supported.
 
@@ -216,7 +216,7 @@ string within the `<head>` section of an HTML document, and is also used by
 other export formats.
 
 
-### Use WikiLinks (Deprecated)###
+### Use WikiLinks (Deprecated) ###
 
 Set to `true` or `1` to enable the use of `WikiWords` and `[[Free Links]]`.
 Requires that you also set `Base URL`. See [WikiLinks (Deprecated)][] for more information.
@@ -260,7 +260,7 @@ information in a PDF's [metadata](http://wiki.creativecommons.org/XMP).
 It can also be used for other purposes (beyond the scope of this document.)
 
 
-### XSLT File (deprecated)###
+### XSLT File (deprecated) ###
 
 This metadata key has been deprecated in favor of `XHTML XSLT`, `RTF XSLT`,
 and `LaTeX XSLT`.
@@ -359,7 +359,7 @@ does not attempt to interpret or make any use of any of these attributes.
 Also, you can't have a multiword attribute span a newline.
 
 
-## WikiLinks (Deprecated)##
+## WikiLinks (Deprecated) ##
 
 
 
